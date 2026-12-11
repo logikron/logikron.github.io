@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4F5F0">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<title>Logikron — IT advisory for growing software teams</title>
+<meta name="description" content="Logikron advises software companies on architecture, security, hiring, tooling and pricing, through in-person working sessions with your team.">
+<link rel="canonical" href="https://logikron.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://logikron.com/">
+<meta property="og:title" content="Logikron — IT advisory for growing software teams">
+<meta property="og:description" content="Logikron advises software companies on architecture, security, hiring, tooling and pricing, through in-person working sessions with your team.">
+<meta property="og:image" content="https://logikron.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Logikron Software Solutions Pvt Ltd", "url": "https://logikron.com/", "logo": "https://logikron.com/icon-512.png", "email": "info@logikron.com", "telephone": "+91-98715-93800", "address": {"@type": "PostalAddress", "streetAddress": "B-167, 1st Floor, North Ex Mall, Sector 9, Rohini", "addressLocality": "Delhi", "postalCode": "110085", "addressCountry": "IN"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marmelad&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#F4F5F0}
+a{color:#0C0D0C}a:hover{color:#3A3B38}
+input,select,textarea,button{font:inherit}
+button,nav,label,legend{font-family:'IBM Plex Sans Condensed','IBM Plex Sans',sans-serif}
+.lk-num{font-family:'IBM Plex Mono',monospace !important}
+.lk-field:focus{outline:2px solid #0C0D0C;outline-offset:1px}
+
+.svc-tab{display:flex;align-items:center;gap:16px;width:100%;min-height:54px;padding:12px 18px;border:1.5px solid #E2E3DB;border-radius:14px;background:#F4F5F0;color:#0C0D0C;text-align:left;cursor:pointer;font-size:17px}
+.svc-tab .svc-n{font-size:13px;color:#5E5F5C}
+.svc-tab[aria-selected="true"]{border-color:#0C0D0C;background:#E3FE63}
+.svc-tab[aria-selected="true"] .svc-n{color:#0C0D0C}
+.svc-tab[aria-selected="true"] .svc-t{font-weight:600}
+.svc-tab:focus-visible,.faq-q:focus-visible,.pill:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid #0C0D0C;outline-offset:2px}
+.pill{min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid #E2E3DB;background:#F4F5F0;color:#0C0D0C;font-size:15px;cursor:pointer}
+.pill[aria-pressed="true"]{border-color:#0C0D0C;background:#E3FE63;font-weight:600}
+[hidden]{display:none !important}
+#submit-btn[disabled]{opacity:.6;cursor:wait}
+.form-error{margin:0;color:#B3261E;font-size:15px}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:90px}
+@media (max-width: 640px){h1{font-size:50px !important}h2{font-size:38px !important}section > div[style*="max-width"],section[style*="max-width"],footer[style*="max-width"]{padding-left:20px !important;padding-right:20px !important}#svc-panel{padding:28px !important}#svc-num{font-size:64px !important}nav[aria-label="Main"] a:not(:last-child){display:none}header > div{padding-left:20px !important;padding-right:20px !important}nav[aria-label="Main"] a:last-child{padding:0 16px !important}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="width: 100%; background: #F4F5F0; color: #0C0D0C; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-size: 17px; line-height: 1.55; overflow-x: clip">
+
+  <!-- NAV -->
+  <header style="position: sticky; top: 0; z-index: 5; background: rgba(244,245,240,0.9); backdrop-filter: blur(10px)">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+      <a href="#top" aria-label="Logikron home" style="display: flex; align-items: center; gap: 12px; text-decoration: none"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 6 V54 H34" stroke="#0C0D0C" stroke-width="9" fill="none"></path><path d="M30 10 H54 V58" stroke="#0C0D0C" stroke-width="9" fill="none"></path><rect x="26.25" y="25.25" width="11.5" height="15.5" fill="#E3FE63" stroke="#0C0D0C" stroke-width="2.5"></rect></svg><svg width="129.6" height="17" viewBox="0 0 366 48" aria-hidden="true" style="display: block"><defs><clipPath id="wm-nav"><rect x="-2" y="0" width="370" height="48"></rect></clipPath></defs><g fill="none" stroke="#0C0D0C" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#wm-nav)"><path transform="translate(0 0)" d="M4 0 V44 H30"></path><path transform="translate(42 0)" d="M12 4 H32 V36 L24 44 H4 V12 Z"></path><path transform="translate(90 0)" d="M36 4 H12 L4 12 V44 H32 V26 H20"></path><path transform="translate(138 0)" d="M4 0 V48"></path><path transform="translate(158 0)" d="M4 0 V48 M8 24 L34 0 M8 24 L34 48"></path><path transform="translate(206 0)" d="M4 48 V4 H30 V26 H4 M16 26 L32 48"></path><path transform="translate(252 0)" d="M12 4 H32 V36 L24 44 H4 V12 Z"></path><path transform="translate(300 0)" d="M4 48 V0 L30 48 V0"></path></g><rect x="344" y="40" width="22" height="8" fill="#0C0D0C"></rect></svg></a>
+      <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px; font-size: 16px; font-weight: 500">
+        <a href="#services" style="color: #0C0D0C; text-decoration: none">Services</a><a href="#process" style="color: #0C0D0C; text-decoration: none">How we work</a><a href="#work" style="color: #0C0D0C; text-decoration: none">Examples</a><a href="#faq" style="color: #0C0D0C; text-decoration: none">FAQ</a>
+        <a href="#contact" style="background: #0C0D0C; color: #F4F5F0; text-decoration: none; padding: 0 22px; border-radius: 999px; font-weight: 600; min-height: 46px; box-sizing: border-box; display: inline-flex; align-items: center">Book a session</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" style="max-width: 1240px; margin: 0 auto; padding: 56px 32px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+    <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+      <p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">IT ADVISORY · NEW DELHI · EST. 2025</p>
+      <h1 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 78px; line-height: 1.04; letter-spacing: -0.025em">IT advisory for growing software <span style="background: #E3FE63; border-radius: 14px; padding: 0 12px; margin-left: -4px; box-decoration-break: clone; -webkit-box-decoration-break: clone">teams.</span></h1>
+      <p style="margin: 0; max-width: 540px; font-size: 21px; line-height: 1.55; color: #5E5F5C">We sit with your engineers, in person, and work through architecture, security, hiring, pricing and tooling at the whiteboard. Then we write it all down.</p>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px">
+        <a href="#contact" style="background: #0C0D0C; color: #F4F5F0; text-decoration: none; padding: 0 28px; min-height: 58px; border-radius: 999px; display: inline-flex; align-items: center; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 19px">Book a working session</a>
+        <a href="#process" style="color: #0C0D0C; text-decoration: none; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 19px">See how we work →</a>
+      </div>
+      <p style="margin: 6px 0 0; display: flex; align-items: center; gap: 10px; font-size: 16px; color: #5E5F5C"><span style="width: 12px; height: 12px; border-radius: 50%; background: #E3FE63; border: 2px solid #0C0D0C; flex: 0 0 auto"></span>In-person sessions across Delhi NCR.</p>
+    </div>
+    <div style="flex: 0 1 580px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E3DB; border-radius: 22px; padding: 14px; box-shadow: 0 30px 60px -30px rgba(12,13,12,0.25)"><svg width="100%" viewBox="0 0 664 716" role="img" aria-label="Whiteboard sketch of a working session: an agenda, open questions on sticky notes, your team reaching a decision, and the decision written up and shared" style="display: block; height: auto">
+  <text x="44" y="70" font-family="Marmelad, sans-serif" font-size="30" fill="#0C0D0C">today</text>
+  <path d="M42 86 Q90 80 130 86" stroke="#E3FE63" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <text font-family="Marmelad, sans-serif" font-size="23" fill="#0C0D0C"><tspan x="48" y="128">1. hiring plan</tspan><tspan x="48" y="168">2. pricing model</tspan><tspan x="48" y="208">3. security review</tspan></text>
+  <path d="M212 116 l9 10 l17 -22" stroke="#0C0D0C" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M232 156 l9 10 l17 -22" stroke="#0C0D0C" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <g transform="translate(318 36) rotate(4)"><rect x="3" y="5" width="150" height="128" rx="3" fill="#C8E24A"></rect><rect width="150" height="128" rx="3" fill="#E3FE63"></rect><text font-family="Marmelad, sans-serif" font-size="21" fill="#0C0D0C"><tspan x="16" y="50">what breaks</tspan><tspan x="16" y="78">first?</tspan></text></g>
+  <g transform="translate(486 70) rotate(-5)"><rect x="3" y="5" width="150" height="128" rx="3" fill="#C8E24A"></rect><rect width="150" height="128" rx="3" fill="#E3FE63"></rect><text font-family="Marmelad, sans-serif" font-size="21" fill="#0C0D0C"><tspan x="16" y="50">cost per</tspan><tspan x="16" y="78">client?</tspan></text></g>
+  <path d="M62 306 Q150 298 250 305 Q256 342 249 382 Q150 390 60 382 Q54 344 62 306 Z" stroke="#0C0D0C" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <text x="155" y="352" text-anchor="middle" font-family="Marmelad, sans-serif" font-size="27" fill="#0C0D0C">your team</text>
+  <path d="M262 344 Q322 334 380 342" stroke="#0C0D0C" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M364 329 L382 342 L363 355" stroke="#0C0D0C" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M496 292 C566 290 604 316 600 344 C596 374 552 392 494 390 C432 388 392 370 394 340 C396 312 436 294 500 296" stroke="#0C0D0C" stroke-width="3.5" fill="#E3FE63" stroke-linecap="round" stroke-linejoin="round"></path>
+  <text x="497" y="350" text-anchor="middle" font-family="Marmelad, sans-serif" font-size="27" fill="#0C0D0C">decision</text>
+  <path d="M497 398 Q492 440 498 478" stroke="#0C0D0C" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M484 462 L498 482 L512 461" stroke="#0C0D0C" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M446 496 L530 494 L554 518 L552 606 L448 608 Z" stroke="#0C0D0C" stroke-width="3.5" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M530 494 L530 518 L554 518" stroke="#0C0D0C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M466 538 L534 536 M466 560 L532 559 M466 582 L512 581" stroke="#0C0D0C" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M392 652 Q497 646 604 652" stroke="#E3FE63" stroke-width="26" stroke-linecap="round" fill="none"></path>
+  <text x="498" y="661" text-anchor="middle" font-family="Marmelad, sans-serif" font-size="24" fill="#0C0D0C">written up + shared</text>
+  <g transform="translate(70 470) rotate(-4)"><rect x="3" y="5" width="150" height="128" rx="3" fill="#C8E24A"></rect><rect width="150" height="128" rx="3" fill="#E3FE63"></rect><text font-family="Marmelad, sans-serif" font-size="21" fill="#0C0D0C"><tspan x="16" y="50">who owns</tspan><tspan x="16" y="78">this?</tspan></text></g>
+  <path d="M232 600 Q300 640 380 640" stroke="#6E6F6E" stroke-width="3" stroke-dasharray="2 9" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg></div>
+  </section>
+
+  <!-- NOTES (from the drawing sheet) -->
+  <section aria-label="In short" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px">
+      <div style="position: relative; padding-top: 18px; border-top: 1.5px solid #0C0D0C; min-width: 0">
+          <div style="position: absolute; left: -4px; top: -5.5px; width: 9px; height: 9px; border-radius: 50%; background: #0C0D0C"></div>
+          <p style="margin: 0 0 6px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em">NOTE 1</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #5E5F5C">Architecture, security, hiring, pricing and tooling.</p>
+        </div>
+      <div style="position: relative; padding-top: 18px; border-top: 1.5px solid #0C0D0C; min-width: 0">
+          <div style="position: absolute; left: -4px; top: -5.5px; width: 9px; height: 9px; border-radius: 50%; background: #0C0D0C"></div>
+          <p style="margin: 0 0 6px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em">NOTE 2</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #5E5F5C">In person, at your office or ours, across Delhi NCR.</p>
+        </div>
+      <div style="position: relative; padding-top: 18px; border-top: 1.5px solid #0C0D0C; min-width: 0">
+          <div style="position: absolute; left: -4px; top: -5.5px; width: 9px; height: 9px; border-radius: 50%; background: #0C0D0C"></div>
+          <p style="margin: 0 0 6px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em">NOTE 3</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #5E5F5C">Every decision written down and handed over.</p>
+        </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" style="background: #FFFFFF; border-top: 1px solid #E2E3DB; border-bottom: 1px solid #E2E3DB">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 32px">
+      <p style="margin: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">FIG. 02 — SERVICES</p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px">
+        <h2 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 56px; line-height: 1.04; letter-spacing: -0.02em">What we advise on</h2>
+        <p style="margin: 0; max-width: 400px; color: #5E5F5C">Select an area to see the scope and what we hand over.</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px">
+        <div role="tablist" aria-label="Services" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+          <button type="button" role="tab" id="svc-tab-0" aria-controls="svc-panel" aria-selected="true" tabindex="0" class="svc-tab" data-svc="0"><span class="lk-num svc-n">01</span><span class="svc-t">Cloud &amp; infrastructure architecture</span></button>
+<button type="button" role="tab" id="svc-tab-1" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="1"><span class="lk-num svc-n">02</span><span class="svc-t">Information security</span></button>
+<button type="button" role="tab" id="svc-tab-2" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="2"><span class="lk-num svc-n">03</span><span class="svc-t">Technical solutions &amp; reviews</span></button>
+<button type="button" role="tab" id="svc-tab-3" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="3"><span class="lk-num svc-n">04</span><span class="svc-t">Cost &amp; pricing models</span></button>
+<button type="button" role="tab" id="svc-tab-4" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="4"><span class="lk-num svc-n">05</span><span class="svc-t">Tools, platforms &amp; vendors</span></button>
+<button type="button" role="tab" id="svc-tab-5" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="5"><span class="lk-num svc-n">06</span><span class="svc-t">Hiring software contractors</span></button>
+<button type="button" role="tab" id="svc-tab-6" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="6"><span class="lk-num svc-n">07</span><span class="svc-t">Internal tools</span></button>
+<button type="button" role="tab" id="svc-tab-7" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="7"><span class="lk-num svc-n">08</span><span class="svc-t">Conferences &amp; client presentations</span></button>
+<button type="button" role="tab" id="svc-tab-8" aria-controls="svc-panel" aria-selected="false" tabindex="-1" class="svc-tab" data-svc="8"><span class="lk-num svc-n">09</span><span class="svc-t">Training &amp; knowledge transfer</span></button>
+
+        </div>
+        <div role="tabpanel" id="svc-panel" aria-live="polite" style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 44px; border-radius: 24px; background: #F4F5F0; border: 1px solid #E2E3DB; display: flex; flex-direction: column; gap: 26px">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+            <span class="lk-num" aria-hidden="true" style="font-weight: 500; font-size: 88px; line-height: 0.85; color: #0C0D0C" id="svc-num">01</span>
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; padding: 6px 12px; border-radius: 999px; background: #E3FE63">ADVISORY</span>
+          </div>
+          <h3 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 38px; line-height: 1.1" id="svc-title">Cloud &amp; infrastructure architecture</h3>
+          <p style="margin: 0; font-size: 19px; color: #5E5F5C; max-width: 620px" id="svc-body">We shape the architecture, infrastructure and data flows with your engineers, so the system they build is one they can run, scale and explain to clients.</p>
+          <div style="border-top: 1px solid #E2E3DB; padding-top: 24px">
+            <p style="margin: 0 0 14px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">WHAT YOUR TEAM GETS</p>
+            <div id="svc-outs" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px">
+              
+                <div style="display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E2E3DB; font-size: 16px">
+                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 L6.5 12 L13 4.5" stroke="#0C0D0C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  <span>Architecture designs</span>
+                </div>
+              
+                <div style="display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E2E3DB; font-size: 16px">
+                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 L6.5 12 L13 4.5" stroke="#0C0D0C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  <span>Data-flow diagrams</span>
+                </div>
+              
+                <div style="display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E2E3DB; font-size: 16px">
+                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 L6.5 12 L13 4.5" stroke="#0C0D0C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                  <span>Design review notes</span>
+                </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" style="background-image: linear-gradient(#EFF0EA 1px, transparent 1px), linear-gradient(90deg, #EFF0EA 1px, transparent 1px); background-size: 24px 24px">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 32px">
+      <p style="margin: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">FIG. 03 — HOW WE WORK</p>
+      <h2 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 56px; line-height: 1.04; letter-spacing: -0.02em; max-width: 760px; margin-bottom: 56px">Guidance you can trace, session by session.</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 36px">
+        <div style="position: relative; padding-top: 22px; border-top: 1.5px solid #0C0D0C; min-width: 0">
+          <div style="position: absolute; left: -5px; top: -6.5px; width: 11px; height: 11px; border-radius: 50%; background: #E3FE63; border: 1.5px solid #0C0D0C; box-sizing: border-box"></div>
+          <p style="margin: 0 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5F5C">STEP 01</p>
+          <h3 style="margin: 0 0 10px; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 26px; line-height: 1.2">Scope in writing</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5F5C">A written agreement sets the areas we cover and the monthly fee. Extra work is scoped and priced before it starts.</p>
+        </div><div style="position: relative; padding-top: 22px; border-top: 1.5px solid #0C0D0C; min-width: 0">
+          <div style="position: absolute; left: -5px; top: -6.5px; width: 11px; height: 11px; border-radius: 50%; background: #E3FE63; border: 1.5px solid #0C0D0C; box-sizing: border-box"></div>
+          <p style="margin: 0 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5F5C">STEP 02</p>
+          <h3 style="margin: 0 0 10px; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 26px; line-height: 1.2">Work in the room</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5F5C">In-person sessions at our Delhi office or your premises. Your team builds; we guide, review and decide alongside them.</p>
+        </div><div style="position: relative; padding-top: 22px; border-top: 1.5px solid #0C0D0C; min-width: 0">
+          <div style="position: absolute; left: -5px; top: -6.5px; width: 11px; height: 11px; border-radius: 50%; background: #E3FE63; border: 1.5px solid #0C0D0C; box-sizing: border-box"></div>
+          <p style="margin: 0 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5F5C">STEP 03</p>
+          <h3 style="margin: 0 0 10px; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 26px; line-height: 1.2">Write it down</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5F5C">Designs and recommendations go in your shared workspace, and every session is logged with date, attendees and topics.</p>
+        </div><div style="position: relative; padding-top: 22px; border-top: 1.5px solid #0C0D0C; min-width: 0">
+          <div style="position: absolute; left: -5px; top: -6.5px; width: 11px; height: 11px; border-radius: 50%; background: #E3FE63; border: 1.5px solid #0C0D0C; box-sizing: border-box"></div>
+          <p style="margin: 0 0 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5F5C">STEP 04</p>
+          <h3 style="margin: 0 0 10px; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 26px; line-height: 1.2">Review the year</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5E5F5C">Monthly invoices name who did the work, and a written annual summary covers the areas, sessions and deliverables.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGAGEMENTS -->
+  <section id="engage" style="max-width: 1240px; margin: 0 auto; padding: 104px 32px">
+    <p style="margin: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">FIG. 04 — ENGAGEMENTS</p>
+    <h2 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 56px; line-height: 1.04; letter-spacing: -0.02em; margin-bottom: 48px">Two ways to work with us.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
+      <div style="padding: 40px; border-radius: 24px; background: #0C0D0C; color: #F4F5F0; display: flex; flex-direction: column; gap: 18px">
+        <span style="align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; padding: 6px 12px; border-radius: 999px; background: #E3FE63; color: #0C0D0C">ONGOING</span>
+        <h3 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 38px; line-height: 1.1">Advisory retainer</h3>
+        <p style="margin: 0; font-size: 18px; color: #C9CAC4">A fixed monthly fee for ongoing guidance across every area above, invoiced once a month.</p>
+        <div style="display: flex; flex-direction: column; gap: 10px; font-size: 17px">
+          <span><span style="color: #E3FE63">→</span> Regular working sessions</span>
+          <span><span style="color: #E3FE63">→</span> Reviews of your team's work</span>
+          <span><span style="color: #E3FE63">→</span> One invoice per month</span>
+        </div>
+        <a href="#contact" style="margin-top: 8px; align-self: flex-start; background: #E3FE63; color: #0C0D0C; text-decoration: none; padding: 0 24px; border-radius: 999px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 17px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Discuss a retainer</a>
+      </div>
+      <div style="padding: 40px; border-radius: 24px; background: #FFFFFF; border: 1px solid #E2E3DB; display: flex; flex-direction: column; gap: 18px">
+        <span style="align-self: flex-start; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; padding: 6px 12px; border-radius: 999px; background: #EAEBE5">PROJECT</span>
+        <h3 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 38px; line-height: 1.1">Scoped engagement</h3>
+        <p style="margin: 0; font-size: 18px; color: #5E5F5C">A defined piece of work, such as a hiring push or a security review, with scope and fee agreed before we start.</p>
+        <div style="display: flex; flex-direction: column; gap: 10px; font-size: 17px">
+          <span>→ Written scope up front</span>
+          <span>→ Fixed fee for the work</span>
+          <span>→ Separate invoice per item</span>
+        </div>
+        <a href="#contact" style="margin-top: 8px; align-self: flex-start; border: 1.5px solid #0C0D0C; color: #0C0D0C; text-decoration: none; padding: 0 24px; border-radius: 999px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 17px; min-height: 50px; box-sizing: border-box; display: inline-flex; align-items: center">Scope a project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXAMPLES (title block) -->
+  <section id="work" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+    <p style="margin: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">FIG. 05 — EXAMPLES</p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+      <h2 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 56px; line-height: 1.04; letter-spacing: -0.02em; max-width: 720px">The kind of thing we get asked.</h2>
+      <p style="margin: 0; max-width: 380px; color: #5E5F5C">A few typical requests, and what we do with them.</p>
+    </div>
+    <div style="border-top: 1px solid #0C0D0C; border-left: 1px solid #0C0D0C; background: #FFFFFF">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr))">
+        <div style="padding: 26px 24px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 12px; min-width: 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #5E5F5C">HIRING</p><p style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-size: 24px; line-height: 1.25">“We need two more developers, fast.”</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5E5F5C"><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; color: #0C0D0C">→ </span>Role profiles, an interview plan and a hiring post, built with your tech lead.</p></div><div style="padding: 26px 24px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 12px; min-width: 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #5E5F5C">PRICING</p><p style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-size: 24px; line-height: 1.25">“What should we quote for this?”</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5E5F5C"><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; color: #0C0D0C">→ </span>A cost model for the engagement, so the proposal covers what the work really takes.</p></div><div style="padding: 26px 24px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 12px; min-width: 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #5E5F5C">SECURITY</p><p style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-size: 24px; line-height: 1.25">“A client sent us a security questionnaire.”</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5E5F5C"><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; color: #0C0D0C">→ </span>Answers you can stand behind, and a short list of what to fix first.</p></div><div style="padding: 26px 24px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 12px; min-width: 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #5E5F5C">ARCHITECTURE</p><p style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-size: 24px; line-height: 1.25">“Will this setup hold when we grow?”</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5E5F5C"><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; color: #0C0D0C">→ </span>A review of the cloud and data-flow design, with the changes written down.</p></div><div style="padding: 26px 24px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 12px; min-width: 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #5E5F5C">INTERNAL TOOLS</p><p style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-size: 24px; line-height: 1.25">“Our numbers live in five spreadsheets.”</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5E5F5C"><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; color: #0C0D0C">→ </span>A design for the bookkeeping and operations dashboard the team will actually use.</p></div><div style="padding: 26px 24px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 12px; min-width: 0"><p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: #5E5F5C">CONFERENCES</p><p style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-size: 24px; line-height: 1.25">“Which events are worth the trip?”</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5E5F5C"><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; color: #0C0D0C">→ </span>A shortlist of industry and AI conferences, and a rehearsal before the talk.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background: #FFFFFF; border-top: 1px solid #E2E3DB; border-bottom: 1px solid #E2E3DB">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+      <div style="flex: 1 1 320px; min-width: 0">
+        <p style="margin: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">FIG. 06 — FAQ</p>
+        <h2 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 56px; line-height: 1.04; letter-spacing: -0.02em">Common questions</h2>
+      </div>
+      <div style="flex: 999 1 600px; min-width: 0; border-top: 1px solid #E2E3DB">
+        
+          <div style="border-bottom: 1px solid #E2E3DB">
+            <button type="button" class="faq-q" aria-expanded="true" aria-controls="faq-a-0" style="width: 100%; min-height: 66px; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: 0; color: #0C0D0C; text-align: left; cursor: pointer; font-size: 20px; font-weight: 600">
+              <span>Who actually does the work?</span>
+              <span aria-hidden="true" class="faq-sign" style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #E3FE63; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #0C0D0C">−</span>
+            </button>
+            <p id="faq-a-0" style="margin: 0; padding: 0 56px 26px 0; color: #5E5F5C; font-size: 17px">Your team does. We guide them in working sessions and provide the designs, documents and recommendations behind the decisions.</p>
+            
+          </div>
+        
+          <div style="border-bottom: 1px solid #E2E3DB">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a-1" style="width: 100%; min-height: 66px; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: 0; color: #0C0D0C; text-align: left; cursor: pointer; font-size: 20px; font-weight: 600">
+              <span>Where do sessions happen?</span>
+              <span aria-hidden="true" class="faq-sign" style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #E3FE63; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #0C0D0C">+</span>
+            </button>
+            <p id="faq-a-1" hidden style="margin: 0; padding: 0 56px 26px 0; color: #5E5F5C; font-size: 17px">At our office in Rohini, Delhi, or at your team’s premises in Delhi NCR, including Gurgaon.</p>
+            
+          </div>
+        
+          <div style="border-bottom: 1px solid #E2E3DB">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a-2" style="width: 100%; min-height: 66px; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: 0; color: #0C0D0C; text-align: left; cursor: pointer; font-size: 20px; font-weight: 600">
+              <span>How is it priced?</span>
+              <span aria-hidden="true" class="faq-sign" style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #E3FE63; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #0C0D0C">+</span>
+            </button>
+            <p id="faq-a-2" hidden style="margin: 0; padding: 0 56px 26px 0; color: #5E5F5C; font-size: 17px">A monthly advisory fee agreed in writing, plus separately scoped project work with the fee agreed before it starts. International clients are invoiced in US dollars.</p>
+            
+          </div>
+        
+          <div style="border-bottom: 1px solid #E2E3DB">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a-3" style="width: 100%; min-height: 66px; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: 0; color: #0C0D0C; text-align: left; cursor: pointer; font-size: 20px; font-weight: 600">
+              <span>What records do we get?</span>
+              <span aria-hidden="true" class="faq-sign" style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #E3FE63; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #0C0D0C">+</span>
+            </button>
+            <p id="faq-a-3" hidden style="margin: 0; padding: 0 56px 26px 0; color: #5E5F5C; font-size: 17px">Deliverables in a shared workspace you control, a log of every session with date, attendees and topics, invoices that name who did the work, and a written annual summary.</p>
+            
+          </div>
+        
+          <div style="border-bottom: 1px solid #E2E3DB">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a-4" style="width: 100%; min-height: 66px; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: 0; color: #0C0D0C; text-align: left; cursor: pointer; font-size: 20px; font-weight: 600">
+              <span>Do you write the code for us?</span>
+              <span aria-hidden="true" class="faq-sign" style="flex: 0 0 36px; height: 36px; border-radius: 50%; background: #E3FE63; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 20px; color: #0C0D0C">+</span>
+            </button>
+            <p id="faq-a-4" hidden style="margin: 0; padding: 0 56px 26px 0; color: #5E5F5C; font-size: 17px">Our work is advisory: guidance, designs and reviews rather than code we write ourselves. Your engineers stay the owners of what gets built.</p>
+            
+          </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; gap: 56px">
+      <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+        <p style="margin: 0 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; color: #5E5F5C">FIG. 07 — CONTACT</p>
+        <h2 style="margin: 0; font-family: Marmelad, 'IBM Plex Sans', sans-serif; font-weight: 400; font-size: 64px; line-height: 1.02; letter-spacing: -0.025em">Get in <span style="background: #E3FE63; border-radius: 12px; padding: 0 10px">touch.</span></h2>
+        <p style="margin: 0; color: #5E5F5C; font-size: 19px; max-width: 440px">Tell us a little about your team and what you need. We reply by email.</p>
+        <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 8px; font-size: 17px">
+          <span style="display: flex; gap: 14px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5F5C; width: 64px; padding-top: 3px">EMAIL</span><a href="mailto:info@logikron.com" style="color: #0C0D0C; text-decoration: none">info@logikron.com</a></span>
+          <span style="display: flex; gap: 14px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5F5C; width: 64px; padding-top: 3px">PHONE</span><a href="tel:+919871593800" style="color: #0C0D0C; text-decoration: none">+91 98715 93800</a></span>
+          <span style="display: flex; gap: 14px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5E5F5C; width: 64px; padding-top: 3px">OFFICE</span>Rohini, New Delhi</span>
+        </div>
+      </div>
+
+      <div style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; padding: 40px; border-radius: 24px; background: #FFFFFF; border: 1px solid #E2E3DB">
+        <form id="contact-form" name="contact" method="post" action="mailto:info@logikron.com" enctype="text/plain" style="display: flex; flex-direction: column; gap: 22px">
+            <input type="hidden" name="topic" id="topic-input" value="Architecture">
+            <fieldset style="border: 0; margin: 0; padding: 0">
+              <legend style="padding: 0; margin-bottom: 12px; font-size: 14px; font-weight: 600">What do you need help with?</legend>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <button type="button" class="pill" aria-pressed="true" data-topic="Architecture">Architecture</button><button type="button" class="pill" aria-pressed="false" data-topic="Security">Security</button><button type="button" class="pill" aria-pressed="false" data-topic="Hiring">Hiring</button><button type="button" class="pill" aria-pressed="false" data-topic="Pricing">Pricing</button><button type="button" class="pill" aria-pressed="false" data-topic="Retainer">Retainer</button><button type="button" class="pill" aria-pressed="false" data-topic="Something else">Something else</button>
+              </div>
+            </fieldset>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+              <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 600">Your name
+                <input class="lk-field" type="text" name="name" required style="height: 50px; padding: 0 14px; border: 1px solid #E2E3DB; border-radius: 12px; background: #F4F5F0; color: #0C0D0C; font-weight: 400">
+              </label>
+              <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 600">Work email
+                <input class="lk-field" type="email" name="email" required style="height: 50px; padding: 0 14px; border: 1px solid #E2E3DB; border-radius: 12px; background: #F4F5F0; color: #0C0D0C; font-weight: 400">
+              </label>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+              <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 600">Company
+                <input class="lk-field" type="text" name="company" style="height: 50px; padding: 0 14px; border: 1px solid #E2E3DB; border-radius: 12px; background: #F4F5F0; color: #0C0D0C; font-weight: 400">
+              </label>
+              <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 600">Team size
+                <select class="lk-field" name="size" style="height: 50px; padding: 0 14px; border: 1px solid #E2E3DB; border-radius: 12px; background: #F4F5F0; color: #0C0D0C; font-weight: 400">
+                  <option>1–10 engineers</option>
+                  <option>11–50 engineers</option>
+                  <option>51–200 engineers</option>
+                  <option>200+ engineers</option>
+                </select>
+              </label>
+            </div>
+            <label style="display: flex; flex-direction: column; gap: 8px; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-size: 14px; font-weight: 600">What are you working on?
+              <textarea class="lk-field" name="message" rows="4" style="padding: 12px 14px; border: 1px solid #E2E3DB; border-radius: 12px; background: #F4F5F0; color: #0C0D0C; font-weight: 400; resize: vertical"></textarea>
+            </label>
+            <button type="submit" id="submit-btn" style="min-height: 58px; border: 0; border-radius: 999px; background: #0C0D0C; color: #F4F5F0; font-size: 18px; font-weight: 600; cursor: pointer">Request a working session</button>
+          </form>
+        <div id="form-sent" hidden style="padding: 80px 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px">
+            <span style="display: inline-flex; align-items: center; gap: 12px; padding: 14px 22px; border-radius: 16px; background: #E3FE63; font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 20px"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#0C0D0C"></circle><path d="M6 11.5 L9.5 15 L16 7.5" stroke="#E3FE63" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>Your email app should now be open.</span>
+            <p style="margin: 0; color: #5E5F5C; max-width: 420px">Press send there and we will reply by email about <span id="sent-topic">your enquiry</span>. If nothing opened, write to <a href="mailto:info@logikron.com" style="color: #0C0D0C">info@logikron.com</a>.</p>
+            <button type="button" id="form-back" style="border: 0; background: none; padding: 0; color: #0C0D0C; font: inherit; font-size: 15px; text-decoration: underline; cursor: pointer">Back to the form</button>
+          </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (title block) -->
+  <footer style="max-width: 1240px; margin: 0 auto; padding: 0 32px 48px">
+    <div style="border-top: 1px solid #0C0D0C; border-left: 1px solid #0C0D0C; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr))">
+      <div style="padding: 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; align-items: center; gap: 12px; min-width: 0"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 6 V54 H34" stroke="#0C0D0C" stroke-width="9" fill="none"></path><path d="M30 10 H54 V58" stroke="#0C0D0C" stroke-width="9" fill="none"></path><rect x="26.25" y="25.25" width="11.5" height="15.5" fill="#E3FE63" stroke="#0C0D0C" stroke-width="2.5"></rect></svg><svg width="114.4" height="15" viewBox="0 0 366 48" aria-hidden="true" style="display: block"><defs><clipPath id="wm-foot"><rect x="-2" y="0" width="370" height="48"></rect></clipPath></defs><g fill="none" stroke="#0C0D0C" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="10" clip-path="url(#wm-foot)"><path transform="translate(0 0)" d="M4 0 V44 H30"></path><path transform="translate(42 0)" d="M12 4 H32 V36 L24 44 H4 V12 Z"></path><path transform="translate(90 0)" d="M36 4 H12 L4 12 V44 H32 V26 H20"></path><path transform="translate(138 0)" d="M4 0 V48"></path><path transform="translate(158 0)" d="M4 0 V48 M8 24 L34 0 M8 24 L34 48"></path><path transform="translate(206 0)" d="M4 48 V4 H30 V26 H4 M16 26 L32 48"></path><path transform="translate(252 0)" d="M12 4 H32 V36 L24 44 H4 V12 Z"></path><path transform="translate(300 0)" d="M4 48 V0 L30 48 V0"></path></g><rect x="344" y="40" width="22" height="8" fill="#0C0D0C"></rect></svg></div>
+      <div style="padding: 18px 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 8px; min-width: 0"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #5E5F5C">DRAWN BY</span><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 18px; line-height: 1.3">Logikron Software Solutions Pvt Ltd</span></div>
+      <div style="padding: 18px 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 8px; min-width: 0"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #5E5F5C">BASED IN</span><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 18px; line-height: 1.3">B-167, 1st Floor, North Ex Mall, Sector 9, Rohini, Delhi 110085</span></div>
+      <div style="padding: 18px 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 8px; min-width: 0"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #5E5F5C">ESTABLISHED</span><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 18px; line-height: 1.3">2025</span></div>
+      <div style="padding: 18px 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 8px; min-width: 0"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #5E5F5C">CIN</span><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 18px; line-height: 1.3"><span class="lk-num" style="font-size: 15px">U62013DL2025PTC459305</span></span></div>
+      <div style="padding: 18px 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 8px; min-width: 0"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #5E5F5C">GSTIN</span><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 18px; line-height: 1.3"><span class="lk-num" style="font-size: 15px">07AAGCL6116R1ZZ</span></span></div>
+      <div style="padding: 18px 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; display: flex; flex-direction: column; gap: 8px; min-width: 0"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: #5E5F5C">CONTACT</span><a href="mailto:info@logikron.com" style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 18px; color: #0C0D0C">info@logikron.com</a><a href="tel:+919871593800" style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 18px; color: #0C0D0C">+91 98715 93800</a></div>
+      <a href="#contact" style="padding: 18px 22px; border-right: 1px solid #0C0D0C; border-bottom: 1px solid #0C0D0C; background: #E3FE63; color: #0C0D0C; text-decoration: none; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; min-width: 0"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.12em">ACTION</span><span style="font-family: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.1">BOOK A WORKING SESSION →</span></a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 20px; font-size: 14px; color: #5E5F5C">
+      <span>© 2026 Logikron Software Solutions Pvt Ltd</span>
+      <a href="/privacy.html" style="color: #5E5F5C">Privacy policy</a>
+    </div>
+  </footer>
+</div>
+<script>(function(){
+var DATA={"data": [{"title": "Cloud & infrastructure architecture", "body": "We shape the architecture, infrastructure and data flows with your engineers, so the system they build is one they can run, scale and explain to clients.", "outs": ["Architecture designs", "Data-flow diagrams", "Design review notes"]}, {"title": "Information security", "body": "Security practices that fit the size of your team, and help meeting the security requirements your clients put in front of you.", "outs": ["Practice checklists", "Client requirement responses", "Fix-first priorities"]}, {"title": "Technical solutions & reviews", "body": "A second senior opinion on hard problems: we work through options with the team and review the work before it goes out.", "outs": ["Solution designs", "Work reviews", "Written recommendations"]}, {"title": "Cost & pricing models", "body": "Costing your client engagements and building pricing for proposals, so what you quote covers what the work really takes.", "outs": ["Engagement cost models", "Proposal pricing", "Documented assumptions"]}, {"title": "Tools, platforms & vendors", "body": "Choosing cloud services, platforms, tools and vendors on fit and cost rather than habit or hype.", "outs": ["Shortlists", "Comparison notes", "Recommendation memo"]}, {"title": "Hiring software contractors", "body": "From role profile to signed contractor: candidate selection, interviews, hiring posts and sound engagement and contracting practices.", "outs": ["Role profiles", "Interview plans", "Hiring posts"]}, {"title": "Internal tools", "body": "Designing the internal systems that keep the company running, such as bookkeeping and operations dashboards.", "outs": ["Tool designs", "Dashboard layouts", "Workflow specs"]}, {"title": "Conferences & client presentations", "body": "Picking the industry and AI conferences worth attending, and coaching how your team presents its technology to clients and on stage.", "outs": ["Conference shortlist", "Talk structure", "Rehearsal sessions"]}, {"title": "Training & knowledge transfer", "body": "Workshops and hand-overs that leave your team able to carry on without us.", "outs": ["Workshops", "Reference documents", "Hand-over sessions"]}], "qa": [{"q": "Who actually does the work?", "a": "Your team does. We guide them in working sessions and provide the designs, documents and recommendations behind the decisions."}, {"q": "Where do sessions happen?", "a": "At our office in Rohini, Delhi, or at your team\u2019s premises in Delhi NCR, including Gurgaon."}, {"q": "How is it priced?", "a": "A monthly advisory fee agreed in writing, plus separately scoped project work with the fee agreed before it starts. International clients are invoiced in US dollars."}, {"q": "What records do we get?", "a": "Deliverables in a shared workspace you control, a log of every session with date, attendees and topics, invoices that name who did the work, and a written annual summary."}, {"q": "Do you write the code for us?", "a": "Our work is advisory: guidance, designs and reviews rather than code we write ourselves. Your engineers stay the owners of what gets built."}], "topicNames": ["Architecture", "Security", "Hiring", "Pricing", "Retainer", "Something else"]};
+var tabs=[].slice.call(document.querySelectorAll('.svc-tab'));
+var outTpl="<div style=\"display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-radius: 12px; background: #FFFFFF; border: 1px solid #E2E3DB; font-size: 16px\">\n                  <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8.5 L6.5 12 L13 4.5\" stroke=\"#0C0D0C\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg>\n                  <span>{{ o }}</span>\n                </div>";
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+function pick(i,focus){
+  tabs.forEach(function(t,k){t.setAttribute('aria-selected',k===i?'true':'false');t.tabIndex=k===i?0:-1;});
+  var d=DATA.data[i];
+  document.getElementById('svc-num').textContent=(i<9?'0':'')+(i+1);
+  document.getElementById('svc-title').textContent=d.title;
+  document.getElementById('svc-body').textContent=d.body;
+  document.getElementById('svc-outs').innerHTML=d.outs.map(function(o){return outTpl.replace('{{ o }}',esc(o));}).join('');
+  document.getElementById('svc-panel').setAttribute('aria-labelledby','svc-tab-'+i);
+  if(focus)tabs[i].focus();
+}
+tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){pick(i);});
+  t.addEventListener('keydown',function(ev){
+    var n=null;
+    if(ev.key==='ArrowDown'||ev.key==='ArrowRight')n=(i+1)%tabs.length;
+    if(ev.key==='ArrowUp'||ev.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;
+    if(n!==null){ev.preventDefault();pick(n,true);}
+  });
+});
+document.querySelectorAll('.faq-q').forEach(function(b){
+  b.addEventListener('click',function(){
+    var open=b.getAttribute('aria-expanded')==='true';
+    document.querySelectorAll('.faq-q').forEach(function(o){
+      o.setAttribute('aria-expanded','false');
+      document.getElementById(o.getAttribute('aria-controls')).hidden=true;
+      o.querySelector('.faq-sign').textContent='+';
+    });
+    if(!open){
+      b.setAttribute('aria-expanded','true');
+      document.getElementById(b.getAttribute('aria-controls')).hidden=false;
+      b.querySelector('.faq-sign').textContent='\u2212';
+    }
+  });
+});
+var topicInput=document.getElementById('topic-input');
+document.querySelectorAll('.pill').forEach(function(p){
+  p.addEventListener('click',function(){
+    document.querySelectorAll('.pill').forEach(function(o){o.setAttribute('aria-pressed','false');});
+    p.setAttribute('aria-pressed','true');
+    topicInput.value=p.getAttribute('data-topic');
+  });
+});
+var form=document.getElementById('contact-form');
+if(form){
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=form.elements;
+    function val(n){var el=f.namedItem(n);return el&&el.value?el.value.trim():'';}
+    var topic=topicInput.value;
+    var lines=['Topic: '+topic,'Name: '+val('name'),'Work email: '+val('email'),'Company: '+(val('company')||'-'),'Team size: '+val('size'),'','What we are working on:',val('message')||'-'];
+    var href='mailto:info@logikron.com?subject='+encodeURIComponent('Working session request: '+topic)+'&body='+encodeURIComponent(lines.join('\r\n'));
+    window.location.href=href;
+    document.getElementById('sent-topic').textContent=topic.toLowerCase();
+    form.hidden=true;
+    document.getElementById('form-sent').hidden=false;
+  });
+  document.getElementById('form-back').addEventListener('click',function(){
+    document.getElementById('form-sent').hidden=true;
+    form.hidden=false;
+  });
+}
+})();
+</script>
+</body>
+</html>
